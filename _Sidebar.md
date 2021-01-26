@@ -1,5 +1,5 @@
 # DiscordEasy
-[![Discord](https://github.com/LeConstellationniste/Discord.py-Framework-/blob/main/im/discord_logo.png)](https://discord.com/)  
+[![Discord](https://github.com/LeConstellationniste/Discord.py-Framework-/blob/main/im/discord_logo.png = 100x100)](https://discord.com/)  
 
 ## Index
 * [Home](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Home)
@@ -9,4 +9,4 @@
 * [LeConstellationniste](https://github.com/LeConstellationniste)
 * [LostPy](https://github.com/LostPy)
 
-[![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png)](https://www.python.org)
+[![Python](https://www.python.org/static/img/python-logo-large.c36dccadd999.png = 100x100)](https://www.python.org)
