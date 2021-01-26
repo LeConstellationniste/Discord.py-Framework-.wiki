@@ -49,7 +49,7 @@ But `self._fct` is executed only if the author of `discord.Message` had the perm
 A subclass of [`Command`](#Command), this class represent a command for user pass in a white list. A message of error is send in the channel where the command is executed if the user isn't in the white list.
 
 ### Attributes
-The attributes of [`Command`][#Command].
+The attributes of [`Command`](#Command).
 
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
