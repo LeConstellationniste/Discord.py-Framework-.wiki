@@ -1,0 +1,2 @@
+# DiscordEasy Exceptions
+
