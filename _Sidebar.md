@@ -1,6 +1,6 @@
 # DiscordEasy
 
-[![Discord](https://github.com/LeConstellationniste/Discord.py-Framework-/blob/main/im/discord_logo.png =100*100)](https://discord.com/)  
+[![Discord](https://github.com/LeConstellationniste/Discord.py-Framework-/blob/main/im/discord_logo.png){width=50%}](https://discord.com/)  
 
 ## Index
 * [Home](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Home)
