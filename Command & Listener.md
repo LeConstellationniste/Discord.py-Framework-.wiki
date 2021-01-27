@@ -1,6 +1,6 @@
 # Command
 
-## Class `Command`
+## Class `Command` <a id="ClassCommand"></a>
 A class to represent a command in Discord.
 
 ### Attributes
@@ -14,7 +14,7 @@ Attribute Name | Type | Description | Default value |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
 
 ### Methods
- * `name_isValid`
+ * `name_isValid` <a id="Command.name_isValid"></a>
    * **Description:** A method to check if the name command in a Discord message is the name of this command or a aliase.
 
    * **Arguments:**
@@ -22,7 +22,7 @@ Attribute Name | Type | Description | Default value |
 
    * **Return:** *boolean* - `True` if `name` is the name of command or a aliase.
 
- * `check`
+ * `check` <a id="Command.check"></a>
    * **Description:** A method to check all functions check of the list `self.checks`.
 
    * **Arguments:**
@@ -30,7 +30,7 @@ Attribute Name | Type | Description | Default value |
 
    * **Return:** *boolean* - `True` if all functions check of the list `self.checks` return `True`.
 
- * `execute`
+ * `execute` <a id="Command.execute"></a>
    * **Description:** A routine wich execute the function when the command is called and if all checks of the list `self.checks` return `True`.
 
    * **Arguments:**
@@ -40,16 +40,16 @@ Attribute Name | Type | Description | Default value |
 
    * **Return:** The result of the function `self.fct`.
 
-## Class `CommandAdmin`
-A subclass of `Command`, this class had the same attributes and methods of [`Command`](#Command).  
+## Class `CommandAdmin` <a id="CommandA"></a>
+A subclass of `Command`, this class had the same attributes and methods of [`Command`](#ClassCommand).  
 But `self._fct` is executed only if the author of `discord.Message` had the permission `administrator`. A message of error is send in the channel where the command is executed if the user had not the permission.
 
 
-## Class `CommandSuperAdmin` <a id="CommandSuperAdmin"></a>
-A subclass of [`Command`](#Command), this class represent a command for user pass in a white list. A message of error is send in the channel where the command is executed if the user isn't in the white list.
+## Class `CommandSuperAdmin` <a id="CommandSuperA"></a>
+A subclass of [`Command`](#ClassCommand), this class represent a command for user pass in a white list. A message of error is send in the channel where the command is executed if the user isn't in the white list.
 
 ### Attributes
-The attributes of [`Command`](#Command).
+The attributes of [`Command`](#ClassCommand).
 
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
@@ -58,7 +58,7 @@ Attribute Name | Type | Description | Default value |
 
 ## Decorators
 
- * `command`
+ * `command` <a id="Dcommand"></a>
    * **Description:** Decorator to build a `Command` faster.
 
    * **Arguments:**
@@ -68,9 +68,9 @@ Attribute Name | Type | Description | Default value |
      * Optionnal[`checks`]: A list of fonction wich return a boolean. The command is executed if all checks function return `True`. Default: a Empty list (there is not check function).
      * Optionnal[`admin`]: *booleean* - If `True`, the command is a `CommandAdmin`. Default: `False`.
 
-   * **Return:** A [Command](#Command) instance
+   * **Return:** A [Command](#ClassCommand) instance
 
- * `command_super_admin`
+ * `command_super_admin` <a id="DsuperCommand"></a>
    * **Description:** Decorator to build a `CommandSuperAdmin` faster.
 
    * **Arguments:**
@@ -80,11 +80,11 @@ Attribute Name | Type | Description | Default value |
      * Optionnal[`checks`]: A list of fonction wich return a boolean. The command is executed if all checks function return `True`. Default: a Empty list (there is not check function).
      * Optionnal[`white_list`]: *list[int]* - The list of [`User.id`](https://discordpy.readthedocs.io/en/latest/api.html#id7) wich can use the command.
 
-   * **Return:** A [CommandSuperAdmin](#CommandSuperAdmin) instance
+   * **Return:** A [CommandSuperAdmin](#CommandSuperA) instance
 
 # Listener
 
-## Class `Listener`
+## Class `Listener` <a id="ClassListener"></a>
 A class to represent a [Discord listener][event-ref].
 
 ### Attributes
@@ -95,7 +95,7 @@ Attribute Name | Type | Description | Default value |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
 
 ### Methods
- * `check`
+ * `check` <a id="Listener.check"></a>
    * **Description:** A method to check all functions check of the list `self.checks`.
 
    * **Arguments:**
@@ -103,7 +103,7 @@ Attribute Name | Type | Description | Default value |
 
    * **Return:** *boolean* - `True` if all functions check of the list `self.checks` return `True`.
 
- * `execute`
+ * `execute` <a id="Listener.execute"></a>
    * **Description:** A routine wich execute the function when the event is called and if all checks of the list `self.checks` return `True`.
 
    * **Arguments:**
@@ -113,7 +113,7 @@ Attribute Name | Type | Description | Default value |
 
 ## Decorator
 
- * `listener`
+ * `listener` <a id="Dlistener"></a>
    * **Description:** Decorator to build a listener faster.
 
    * **Arguments:**
