@@ -2,150 +2,32 @@
 
 ## bot
 
-### Class `BaseBot` <a id="BaseBot"></a>
+### Class [`BaseBot`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBot)
 A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
 
-#### Attributes
-Attribute Name | Type | Description | Default value |
-:------------: | :--: | ----------- | :-----------: |
-`prefix` | *str* | The prefix of bot to call a command in Discord | |
-`token` | *str* | The [Discord Bot token][discord-dev]. | |
-`avatar_url` | *str* | Avatar url of bot. A shortcut to `client.user.avatar_url`. | Initialize with the event [`on_ready`][on_ready] |
-`app_info` | *discord.AppInfo* | The [`discord.AppInfo`][AppInfo] instance. | Initialize with the event [`on_ready`][on_ready] |
-
 #### Methods
- * `on_command_error` <a id="OnCommandError"></a>
-   * **Description:** A routine use when a error in a command is raised.
-     * If error is a [`errors.MissingArgumentsError`][MissingArgumentsError], the routine  [`on_missing_arguments`](#OnMissingArguments) is called.
-     * If error is a [`errors.DiscordTypeError`][DiscordTypeError], the routine [`on_type_error`](#OnTypeError) is called.
-     * If error is a [`errors.ConditionError`][ConditionError], the routine [`on_condition_error`](#OnConditionError) is called.
-     * If error is a [`discord.Forbidden`][Forbidden], the routine [`on_permission_error`](#OnPermissionError) is called.
-     * Else, a `Logs.error` is display with `error.message` and the traceback.
+ * [`on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError)
+ * [`on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError)
+ * [`on_missing_arguments`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnMissingArguments)
+ * [`on_type_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnTypeError)
+ * [`on_forbidden_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnForbiddenError)
+ * [`on_permission_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnPermissionError)
+ * [`on_condition_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnConditionError)
 
-   * **Arguments:**
-     * `error`: *Exception* - The error raise.
-     * `message`: [*discord.Message*][Message] - The Discord message which raised the error.
-
- * `on_discord_event_error` <a id="OnDiscordEventError"></a>
-   * **Description:** A routine use when a error in a listener is raised. A `Logs.error` is display with `error.message` and the traceback.
-
-   * **Arguments:**
-     * `error`: *Exception* - The error raise.
-
- * `on_missing_arguments` <a id= "OnMissingArguments"></a>
-   * **Description:** A routine which send a error message, for a missing of argument, in `channel`.
-
-   * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
-
- * `on_type_error` <a id= "OnTypeError"></a>
-   * **Description:** A routine which send a error message, for a type error, in `channel`.
-
-   * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
-     * `types`: *list[type]* - types of arguments ask in the command ([`Command.types_options`][Command])
-
- * `on_forbidden_error` <a id= "OnForbiddenError"></a>
-   * **Description:** A routine which send a error message, for a forbidden error (the bot have not the permission), in `channel`.
-
-   * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
-
- * `on_permission_error` <a id= "OnPermissionError"></a>
-   * **Description:** A routine which send a error message, for a permission error (the user have not permission), in `channel`.
-
-   * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
-
- * `on_condition_error` <a id= "OnConditionError"></a>
-   * **Description:** A routine which send a error message, for a condition error (when checks functions pass in command return `False`), in `channel`.
-
-   * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
-
-### Class `Bot` <a id="Bot"></a>
+### Class [`Bot`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Bot)
 The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
 
-#### Attributes
-Attribute Name | Type | Description | Default value |
-:------------: | :--: | ----------- | :-----------: |
-`prefix` | *str* | The prefix of bot to call a command in Discord | |
-`token` | *str* | The [Discord Bot token][discord-dev]. | |
-`avatar_url` | *str* | Avatar url of bot. A shortcut to `client.user.avatar_url`. | Initialize with the event [`on_ready`][on_ready] |
-`app_info` | *discord.AppInfo* | The [`discord.AppInfo`][AppInfo] instance. | Initialize with the event [`on_ready`][on_ready] |
-`send_errors` | *bool* | If `True`, the errors raised are send to the owner of application ([`self.app_info.owner`][AppInfo]). | `False` |
-`print_traceback` | *bool* | If `True`, all traceback are displayed in console logs. | `True` |
-`sep_args` | *str* | The separator of arguments in a [command][Command], use to extract arguments of a [Discord message][Message]. | `" "` |
-`commands` | *list[[Command][Command]]* | The list of commands of bot. | `[]` |
-`listeners` | *list[[Listener][Listener]]* | The list of listeners of bot. | `[]` |
-`list_set` | *list[[CommandSet][CommandSet]]* | The list of commands set of bot. | `[]` |
-
 #### Methods
 
- * `send_error_to_owner` <a id= "SendErrorToOwner"></a>
-   * **Description:** A routine which send a error message to owner of application when a error was raised.
-
-   * **Arguments:**
-     * `error`: *Exception* - The error raised.
-     * `traceback_msg`: *str* - the traceback message.
-     * `where`: *str* - the function name where the error was raised.
- 
-  * `on_command_error` <a id="OnCommandError2"></a>
-   * **Description:** A routine use when a error in a command is raised.
-     * If error is a [`errors.MissingArgumentsError`][MissingArgumentsError], the routine  [`on_missing_arguments`](#OnMissingArguments) is called.
-     * If error is a [`errors.DiscordTypeError`][DiscordTypeError], the routine [`on_type_error`](#OnTypeError) is called.
-     * If error is a [`errors.ConditionError`][ConditionError], the routine [`on_condition_error`](#OnConditionError) is called.
-     * If error is a [`discord.Forbidden`][Forbidden], the routine [`on_permission_error`](#OnPermissionError) is called.
-     * Else, a `Logs.error` is display with `error.message`. If `self.print_traceback` is `True`, the traceback is also displayed and if `self.send_errors` is `True`, [`send_error_to_owner`](#SendErrorToOwner) is called.
-
-   * **Arguments:**
-     * `error`: *Exception* - The error raise.
-     * `message`: [*discord.Message*][Message] - The Discord message which raised the error.
-
- * `on_discord_event_error` <a id="OnDiscordEventError"></a>
-   * **Description:** A routine use when a error in a listener is raised. A `Logs.error` is display with `error.message`.  If `self.print_traceback` is `True`, the traceback is also displayed and if `self.send_errors` is `True`, [`send_error_to_owner`](#SendErrorToOwner) is called.
-
-   * **Arguments:**
-     * `error`: *Exception* - The error raise.
-
- * `add_command` <a id="AddCommand"></a>
-   * **Description:** a method to add a command to the bot.
-
-   * **Arguments:**
-     * `command`: *[Command][Command]* or *function* - The command or function to add to the bot. If it's a `function`, a [Command][Command] instance is created with this function.
-     * `checks`: *list[function]* - A list of function which return a boolean to check if the command can be execute or not. Use only if `command` argument is a `function`.
-     * `types_options`: *list[type]* - A list of type of arguments (option) of the command, use to automatically convert the arguments given in the message Discord. Use only if `command` argument is a `function`.
-     * `admin`: *bool* - If `True` the command is a [`CommandAdmin`][CommandAdmin] instance. Use only if `command` argument is a `function`.
-     * `super_admin`: *bool* - If `True` the command is a [`CommandSuperAdmin`][CommandSuperAdmin] instance. Use only if `command` argument is a `function`.
-     * `white_list`: *list[int]* - The list of [`User.id`][user-id] which can use the command. Use only if `command` argument is a `function` and if `super_admin` argument is `True`.
-
- * `add_listener` <a id="AddListener"></a>
-   * **Description:** a method to add a listener to the bot.
-
-   * **Arguments:**
-     * `listener`: *[Listener][Listener]* or *function* - The listener to add to the bot. If it's a `function`, a [Listener][Listener] instance is created with this function.
-     * `event_name`: *str* - the event name wich call the listener. Use only if `listener` argument is a `function`.
-     * `checks`: *list[function]* - A list of function which return a boolean to check if the listener can be execute or not. Use only if `listener` argument is a `function`.
-
- * `add_commands` <a id="AddCommands"></a>
-   * **Description:** a method to add several command to the bot.
-
-   * **Arguments:**
-
- * `add_listeners` <a id="AddListeners"></a>
-   * **Description:** a method to add several listener to the bot.
-
-   * **Arguments:**
-
- * `add_command_set` <a id="AddCommandSet"></a>
-   * **Description:** a method to add a command set to the bot.
-
-   * **Arguments:**
-
- * `run` <a id="Run"></a>
-   * **Description:** a method to launch the bot, it's the `Clent.run` method overwritte.
-
-   * **Arguments:** This method hasn't argument.
+ * [`send_error_to_owner`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#SendErrorToOwner)
+ * [`on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError2)
+ * [`on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError2)
+ * [`add_command`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommand)
+ * [`add_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListener)
+ * [`add_commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommands)
+ * [`add_listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListeners)
+ * [`add_command_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommandSet)
+ * [`run`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Run)
 
 ## easyCommands
 
