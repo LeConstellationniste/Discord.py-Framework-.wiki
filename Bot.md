@@ -100,7 +100,7 @@ Attribute Name | Type | Description | Default value |
      * `error`: *Exception* - The error raise.
      * `message`: [*discord.Message*][Message] - The Discord message which raised the error.
 
- * `on_discord_event_error` <a id="OnDiscordEventError"></a>
+ * `on_discord_event_error` <a id="OnDiscordEventError2"></a>
    * **Description:** A routine use when a error in a listener is raised. A `Logs.error` is display with `error.message`.  If `self.print_traceback` is `True`, the traceback is also displayed and if `self.send_errors` is `True`, [`send_error_to_owner`](#SendErrorToOwner) is called.
 
    * **Arguments:**
