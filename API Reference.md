@@ -11,7 +11,7 @@ A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
  * [`BaseBot.avatar_url`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
  * [`BaseBot.app_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
 
-#### [Methods](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotMethods)
+#### Methods
  * [`BaseBot.on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError)
  * [`BaseBot.on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError)
  * [`BaseBot.on_missing_arguments`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnMissingArguments)
@@ -123,7 +123,15 @@ A class to represent a [Discord listener][event-ref].
 
  * [`listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Dlistener)
 
-### Class `CommandSet`
+### Class [`CommandSet`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet)
+
+#### Attributes
+ * [`commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
+ * [`listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
+
+#### Methods
+ * [`execute_cmd`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeCommand)
+ * [`execute_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeListener)
 
 ## errors
  * [`DiscordEasyError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordEasyError)

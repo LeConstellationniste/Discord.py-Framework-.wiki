@@ -25,7 +25,7 @@ class MyCommandSet(CommandSet):
 |listeners|*list[[Listener][Listener]]*|The list of listeners of CommandSet (automatically initialized)|`[]`|
 
 ## Methods
- * `CommandSet.execute_cmd`
+ * `CommandSet.execute_cmd` <a id="executeCommand"></a>
    * **Description:** A routine wich check all commands of `CommandSet.commands` with the command name pass in argument and execute the command if the name is valid.
 
    * **Arguments:**
@@ -33,7 +33,7 @@ class MyCommandSet(CommandSet):
      * `name`: *str* - The command name use in Discord Message.
      * `options`: *list[str]* - The list of options to pass in the command function.
  
- * `CommandSet.execute_listener`
+ * `CommandSet.execute_listener` <a id="executeListener"></a>
    * **Description:** A routine wich check all listeners of `CommandSet.listeners` with the event name pass in argument and execute the listener if the event name is valid.
 
    * **Arguments:**
