@@ -126,14 +126,35 @@ A class to represent a [Discord listener][event-ref].
 ### Class `CommandSet`
 
 ## errors
-
+ * [`DiscordEasyError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordEasyError)
+ * [`CommandError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#CommandError)
+ * [`MissingArgumentsError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#MissingArgumentsError)
+ * [`DiscordTypeError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordTypeError)
+ * [`DiscordPermissionError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordPermissionError)
+ * [`ConditionError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#ConditionError)
+ * [`DiscordEventError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordEventError)
 
 ## utils
 
 ### Class `Logs`
+#### Attributes class
+ * [`color_debug`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#AttributesLogs)
+ * [`color_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#AttributesLogs)
+ * [`color_warning`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#AttributesLogs)
+ * [`color_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#AttributesLogs)
+ * [`color_success`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#AttributesLogs)
+
+#### Methods
+ * [`info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#info)
+ * [`debug`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#debug)
+ * [`warning`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#warning)
+ * [`error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#error)
+ * [`success`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#success)
 
 ### Utils functions
 
+ * [`convert_list_str`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#convertListStr)
+ * [`replace_multiple`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#replaceMultiple)
 
 [event-ref]: https://discordpy.readthedocs.io/en/latest/api.html#event-reference
 [on_ready]: https://discordpy.readthedocs.io/en/latest/api.html#discord.on_ready

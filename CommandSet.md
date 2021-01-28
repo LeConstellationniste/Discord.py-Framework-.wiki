@@ -12,6 +12,10 @@ class MyCommandSet(CommandSet):
 	@command(name="HelloWorld", aliases=("Hello", ))
 	async def my_command(self, message):
 		await message.channel.send("Hello world !")
+
+	@listener()
+	async def on_member_join(self, member):
+		await member.send(f"Welcome in {member.guild.name} !")
 ```
 
 ## Attributes
