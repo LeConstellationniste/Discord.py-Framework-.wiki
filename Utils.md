@@ -9,6 +9,7 @@ The logs created with this class follow this format :
 
 ### Attributes class <a id="AttributesLogs"></a>
 **Only if [colorama package][colorama] is imported!**
+
 |Attributes Name|Description|Default value|
 |:-------------:|:------------:|---------------------------------------------------------------|:-----------:|
 |`color_debug`| The color use for debug logs| `colorama.Fore.CYAN`|
