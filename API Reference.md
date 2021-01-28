@@ -5,35 +5,123 @@
 ### Class [`BaseBot`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBot)
 A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
 
-#### Methods
- * [`on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError)
- * [`on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError)
- * [`on_missing_arguments`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnMissingArguments)
- * [`on_type_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnTypeError)
- * [`on_forbidden_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnForbiddenError)
- * [`on_permission_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnPermissionError)
- * [`on_condition_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnConditionError)
+#### Attributes
+ * [`BaseBot.prefix`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.token`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.avatar_url`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.app_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+
+#### [Methods](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotMethods)
+ * [`BaseBot.on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError)
+ * [`BaseBot.on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError)
+ * [`BaseBot.on_missing_arguments`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnMissingArguments)
+ * [`BaseBot.on_type_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnTypeError)
+ * [`BaseBot.on_forbidden_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnForbiddenError)
+ * [`BaseBot.on_permission_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnPermissionError)
+ * [`BaseBot.on_condition_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnConditionError)
 
 ### Class [`Bot`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Bot)
 The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
 
+#### Attributes
+ * [`Bot.prefix`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.token`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.avatar_url`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.app_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.send_errors`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.print_traceback`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.sep_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.list_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+
 #### Methods
 
- * [`send_error_to_owner`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#SendErrorToOwner)
- * [`on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError2)
- * [`on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError2)
- * [`add_command`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommand)
- * [`add_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListener)
- * [`add_commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommands)
- * [`add_listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListeners)
- * [`add_command_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommandSet)
- * [`run`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Run)
+ * [`Bot.send_error_to_owner`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#SendErrorToOwner)
+ * [`Bot.on_command_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnCommandError2)
+ * [`Bot.on_discord_event_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnDiscordEventError2)
+ * [`Bot.add_command`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommand)
+ * [`Bot.add_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListener)
+ * [`Bot.add_commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommands)
+ * [`Bot.add_listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListeners)
+ * [`Bot.add_command_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommandSet)
+ * [`Bot.run`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Run)
 
 ## easyCommands
 
 ### Class `Command`
+A class to represent a command in Discord.
+
+#### Attributes
+ * [`Command._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+
+#### Methods
+
+ * [`Command.name_isValid`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.name_isValid)
+ * [`Command.check`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.check)
+ * [`Command.execute`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.execute)
+
+### Class [`CommandAdmin`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandA)
+A subclass of `Command`, to represent a command for members with the permission `administrator`.
+
+#### Attributes
+ * [`CommandAdmin._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+
+#### Methods
+
+ * [`Command.name_isValid`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.name_isValid)
+ * [`Command.check`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.check)
+ * [`Command.execute`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.execute)
+
+### Class [CommandSuperAdmin](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandSuperA)
+A subclass of [`Command`](#ClassCommand), this class represent a command for user pass in a white list.
+
+#### Attributes
+ * [`CommandSuperAdmin._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.white_list`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandSuperAttributes)
+
+#### Methods
+
+ * [`Command.name_isValid`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.name_isValid)
+ * [`Command.check`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.check)
+ * [`Command.execute`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Command.execute)
+
+### Decorators
+
+ * [`command`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Dcommand)
+ * [`command_super_admin`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#DsuperCommand)
 
 ### Class `Listener`
+A class to represent a [Discord listener][event-ref].
+
+#### Attributes
+ * [`Listener._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#ListenersAttributes)
+ * [`Listener.event_name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#ListenersAttributes)
+ * [`Listener.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#ListenersAttributes)
+
+#### Methods
+
+ * [`Listener.check`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Listener.check)
+ * [`Listener.execute`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Listener.execute)
+
+### Decorators
+
+ * [`listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Dlistener)
 
 ### Class `CommandSet`
 

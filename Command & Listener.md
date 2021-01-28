@@ -3,7 +3,7 @@
 ## Class `Command` <a id="ClassCommand"></a>
 A class to represent a command in Discord.
 
-### Attributes
+### Attributes <a id="CommandAttributes"></a>
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `_fct` | *function* | The function executed when the command is called in Discord (with `name` attribute). | |
@@ -13,7 +13,7 @@ Attribute Name | Type | Description | Default value |
 `nb_args` | *int* | The number of argument to pass in `_fct`. | Calcul the number with the signature of `_fct` |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
 
-### Methods
+### Methods <a id="CommandMethods"></a>
  * `name_isValid` <a id="Command.name_isValid"></a>
    * **Description:** A method to check if the name command in a Discord message is the name of this command or a aliase.
 
@@ -48,7 +48,7 @@ But `self._fct` is executed only if the author of `discord.Message` had the perm
 ## Class `CommandSuperAdmin` <a id="CommandSuperA"></a>
 A subclass of [`Command`](#ClassCommand), this class represent a command for user pass in a white list. A message of error is send in the channel where the command is executed if the user isn't in the white list.
 
-### Attributes
+### Attributes <a id="CommandSuperAttributes"></a>
 The attributes of [`Command`](#ClassCommand).
 
 Attribute Name | Type | Description | Default value |
@@ -56,7 +56,7 @@ Attribute Name | Type | Description | Default value |
 `white_list` | *list[int]* | The list of [`User.id`](https://discordpy.readthedocs.io/en/latest/api.html#id7) wich had the permission to use the command. | `[]` |
 
 
-## Decorators
+## Decorators <a id="CommandDecorators"></a>
 
  * `command` <a id="Dcommand"></a>
    * **Description:** Decorator to build a `Command` faster.
@@ -87,14 +87,14 @@ Attribute Name | Type | Description | Default value |
 ## Class `Listener` <a id="ClassListener"></a>
 A class to represent a [Discord listener][event-ref].
 
-### Attributes
+### Attributes <a id="ListenerAttributes"></a>
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `_fct` | *routine* | The function executed when the [event][event-ref] is called. | |
 `event_name` | *str* | The name of event which must be called. This name must be in the [event reference list][event-ref] | `_fct.__name__` |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
 
-### Methods
+### Methods <a id="ListenerMethods"></a>
  * `check` <a id="Listener.check"></a>
    * **Description:** A method to check all functions check of the list `self.checks`.
 
@@ -111,7 +111,7 @@ Attribute Name | Type | Description | Default value |
 
    * **Return:** The result of the function `self.fct`.
 
-## Decorator
+## Decorator <a id="ListenerDecorators"></a>
 
  * `listener` <a id="Dlistener"></a>
    * **Description:** Decorator to build a listener faster.

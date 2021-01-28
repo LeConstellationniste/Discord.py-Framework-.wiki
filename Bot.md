@@ -3,7 +3,7 @@
 ## Class `BaseBot` <a id="BaseBot"></a>
 A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
 
-### Attributes
+### Attributes <a id="BaseBotAttributes"></a>
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `prefix` | *str* | The prefix of bot to call a command in Discord | |
@@ -11,7 +11,7 @@ Attribute Name | Type | Description | Default value |
 `avatar_url` | *str* | Avatar url of bot. A shortcut to `client.user.avatar_url`. | Initialize with the event [`on_ready`][on_ready] |
 `app_info` | *discord.AppInfo* | The [`discord.AppInfo`][AppInfo] instance. | Initialize with the event [`on_ready`][on_ready] |
 
-### Methods
+### Methods <a id="BaseBotMethods"></a>
  * `on_command_error` <a id="OnCommandError"></a>
    * **Description:** A routine use when a error in a command is raised.
      * If error is a [`errors.MissingArgumentsError`][MissingArgumentsError], the routine  [`on_missing_arguments`](#OnMissingArguments) is called.
@@ -53,7 +53,7 @@ Attribute Name | Type | Description | Default value |
    * **Description:** A routine which send a error message, for a permission error (the user have not permission), in `channel`.
 
    * **Arguments:**
-     * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
+     * `channel`: *[discord.TextChannel][TextChannel]* or *[discord.DMChannel][DMChannel]* - The channel where the command was called.
 
  * `on_condition_error` <a id= "OnConditionError"></a>
    * **Description:** A routine which send a error message, for a condition error (when checks functions pass in command return `False`), in `channel`.
@@ -64,7 +64,7 @@ Attribute Name | Type | Description | Default value |
 ## Class `Bot` <a id="Bot"></a>
 The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
 
-### Attributes
+### Attributes <a id="BotAttributes"></a>
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `prefix` | *str* | The prefix of bot to call a command in Discord | |
@@ -78,7 +78,7 @@ Attribute Name | Type | Description | Default value |
 `listeners` | *list[[Listener][Listener]]* | The list of listeners of bot. | `[]` |
 `list_set` | *list[[CommandSet][CommandSet]]* | The list of commands set of bot. | `[]` |
 
-### Methods
+### Methods <a id="BotMethods"></a>
 
  * `send_error_to_owner` <a id= "SendErrorToOwner"></a>
    * **Description:** A routine which send a error message to owner of application when a error was raised.
@@ -151,6 +151,8 @@ Attribute Name | Type | Description | Default value |
 [AppInfo]: https://discordpy.readthedocs.io/en/latest/api.html#appinfo
 [Client]: https://discordpy.readthedocs.io/en/latest/api.html#client
 [Message]: https://discordpy.readthedocs.io/en/latest/api.html#message
+[TextChannel]: https://discordpy.readthedocs.io/en/latest/api.html#textchannel
+[DMChannel]: https://discordpy.readthedocs.io/en/latest/api.html#dmchannel
 [user-id]: https://discordpy.readthedocs.io/en/latest/api.html#discord.User.id
 [MissingArgumentsError]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#MissingArgumentsError
 [DiscordTypeError]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordTypeError
