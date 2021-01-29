@@ -19,6 +19,7 @@ A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
  * [`BaseBot.on_forbidden_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnForbiddenError)
  * [`BaseBot.on_permission_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnPermissionError)
  * [`BaseBot.on_condition_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#OnConditionError)
+ * [`Bot.run`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Run)
 
 ### Class [`Bot`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Bot)
 The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
@@ -45,7 +46,6 @@ The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
  * [`Bot.add_commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommands)
  * [`Bot.add_listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListeners)
  * [`Bot.add_command_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommandSet)
- * [`Bot.run`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#Run)
 
 ## easyCommands
 
