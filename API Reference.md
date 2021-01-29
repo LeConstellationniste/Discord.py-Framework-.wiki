@@ -104,7 +104,6 @@ A subclass of [`Command`](#ClassCommand), this class represent a command for use
 ### Decorators
 
  * [`command`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#Dcommand)
- * [`command_super_admin`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#DsuperCommand)
 
 ### Class `Listener`
 A class to represent a [Discord listener][event-ref].

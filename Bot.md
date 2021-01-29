@@ -1,4 +1,19 @@
 # Bot
+Basic use of the bot class :
+```py
+import asyncio
+import discord
+from discordEasy import Bot
+
+token = "yourToken"
+prefix = ">"
+
+bot = Bot(prefix=prefix, token=token)  # A instance of Bot is created
+
+...  # Add Commands, Listeners and CommmandSet here.
+
+bot.run()  # the bot is started
+```
 
 ## Class `BaseBot` <a id="BaseBot"></a>
 A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
@@ -60,6 +75,11 @@ Attribute Name | Type | Description | Default value |
 
    * **Arguments:**
      * `channel`: *discord.TextChannel* or *discord.DMChannel* - The channel where the command was called.
+
+ * `run` <a id="Run"></a>
+   * **Description:** a method to launch the bot, it's the `Clent.run` method overwritte.
+
+   * **Arguments:** This method hasn't argument.
 
 ## Class `Bot` <a id="Bot"></a>
 The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
@@ -134,16 +154,15 @@ Attribute Name | Type | Description | Default value |
    * **Description:** a method to add several listener to the bot.
 
    * **Arguments:**
+     * `listeners`: *list* or *dict* - A list of [Listener][Listener] or of routine, or a dictionnary with the event name in key and the routine in value.
+     * OPTIONNAL[`checks`]: *list[function]*, default `[]` - The list of check to execute listeners.
 
  * `add_command_set` <a id="AddCommandSet"></a>
    * **Description:** a method to add a command set to the bot.
 
    * **Arguments:**
+     * `command_set`: [*CommandSet*][CommandSet] - The [CommandSet][CommandSet] to add.
 
- * `run` <a id="Run"></a>
-   * **Description:** a method to launch the bot, it's the `Clent.run` method overwritte.
-
-   * **Arguments:** This method hasn't argument.
 
 [event-ref]: https://discordpy.readthedocs.io/en/latest/api.html#event-reference
 [on_ready]: https://discordpy.readthedocs.io/en/latest/api.html#discord.on_ready
