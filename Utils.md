@@ -8,15 +8,16 @@ The logs created with this class follow this format :
 `{TYPE_LOG}` can be `INFO`, `DEBUG`, `ERROR`, `WARNING` or `SUCCESS`. And `{message}` a message pass in argument.
 
 ### Attributes class <a id="AttributesLogs"></a>
-**Only if [colorama package][colorama] is imported!**
+**The color attributes are initialized only if [colorama package][colorama] is imported!**
 
-|Attributes Name|Description|Default value|
-|:-------------:|---------------------------------------------------------------|:-----------:|
-|`color_debug`| The color use for debug logs| `colorama.Fore.CYAN`|
-|`color_info`| The color use for info logs| `colorama.Fore.WHITE`|
-|`color_warning`| The color use for warning logs| `colorama.Fore.YELLOW`|
-|`color_error`| The color use for error logs| `colorama.Fore.RED`|
-|`color_success`| The color use for success logs| `colorama.Fore.GREEN`|
+|Attributes Name|colorama must be installed | Description | Default value |
+|:-------------:|:---------------:|-------------|:-------------:|
+| `date_fmt` | NO | The date format, see [datetime] format |  `"%Y-%m-%d to %H:%M:%S"` |
+|`color_debug`| YES | The color use for debug logs| `colorama.Fore.CYAN`|
+|`color_info`| YES | The color use for info logs| `colorama.Fore.WHITE`|
+|`color_warning`| YES | The color use for warning logs| `colorama.Fore.YELLOW`|
+|`color_error`| YES | The color use for error logs| `colorama.Fore.RED`|
+|`color_success`| YES | The color use for success logs| `colorama.Fore.GREEN`|
 
 ### Static methods
  * `info` <a id="info"></a>

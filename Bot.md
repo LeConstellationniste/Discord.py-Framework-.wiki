@@ -149,6 +149,14 @@ Attribute Name | Type | Description | Default value |
    * **Description:** a method to add several command to the bot.
 
    * **Arguments:**
+    * `commands`: *list* or *dict* or [*CommandSet*][CommandSet] - The list, dict of commands and functions, to add or a [CommandSet][CommandSet] to add. Several possible uses :
+      * If `commands` is a *list*: the values can be a function, a [command][Command] or a tuple/list `(function, types_options)`.
+      * If `commands` is a *dict*: the keys are the names of commands and the values can be a function or a tuple/list `function, types_options`.
+      * If `commands` is a [*CommandSet*][CommandSet], the other arguments are not used and the CommandSet is add to `Bot.list_set`.
+    * `checks`: *list[function]* - the list of check functions, applied to all functions pass in `commands` argument (but not to [Commands][Command]).
+    * `admin`: *bool* - If `True`, all functions in `commands` are [admin commands][CommandAdmin] (but not to [Commands][Command]).
+    * `super_admin`: *bool* - If `True`, all functions in `commands` are [SuperAdmin commands][CommandSuperAdmin] (but not to [Commands][Command]).
+    * `white_list`: *list[int]* - The list of user id to add in the white list. Only use if `super_admin` is `True`.
 
  * `add_listeners` <a id="AddListeners"></a>
    * **Description:** a method to add several listener to the bot.
@@ -156,12 +164,6 @@ Attribute Name | Type | Description | Default value |
    * **Arguments:**
      * `listeners`: *list* or *dict* - A list of [Listener][Listener] or of routine, or a dictionnary with the event name in key and the routine in value.
      * OPTIONNAL[`checks`]: *list[function]*, default `[]` - The list of check to execute listeners.
-
- * `add_command_set` <a id="AddCommandSet"></a>
-   * **Description:** a method to add a command set to the bot.
-
-   * **Arguments:**
-     * `command_set`: [*CommandSet*][CommandSet] - The [CommandSet][CommandSet] to add.
 
 
 [event-ref]: https://discordpy.readthedocs.io/en/latest/api.html#event-reference

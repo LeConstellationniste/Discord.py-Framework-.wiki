@@ -58,6 +58,7 @@ Managing of Permissions error| 1 | ✅ | With class [CommandAdmin]() and [Comman
 Checks functions | 1 | ✅ | You can specify a list of check function (wich return a boolean) to check if a [command]() or a [listener]() can be executed or not. A error message is send in the channel of command if the user don't valid the list of checks. | 📅 2021-01-25 |
 Decorators | 1 | ✅ | You can create [command]() and [listener]() with decorators. | 📅 2021-01-25 |
 Color logs | 1 | ✅ | With the class [`Logs`](), you can display logs with the date, if you have installed [colorama package][color], the logs are colored | 📅 2021-01-18 |
+Datetime format logs | 1 | ✅ | You can change the datetime format of logs with attribute class `Logs.date_fmt`. | 📅 2021-01-30 |
 Save logs | 1 | ✅ | You can save logs with `path_save` argument of staticmethods of the class [`Logs`]() | 📅 2021-01-25 |
 
 

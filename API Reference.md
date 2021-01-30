@@ -45,7 +45,6 @@ The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
  * [`Bot.add_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListener)
  * [`Bot.add_commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommands)
  * [`Bot.add_listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddListeners)
- * [`Bot.add_command_set`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#AddCommandSet)
 
 ## easyCommands
 

@@ -3,7 +3,7 @@ Base class to create a group of commands and listeners. Example :
 ```py
 import asyncio
 import discord
-from discordEasy.easyCommands import CommandSet, command, listener
+from discordEasy.objects import CommandSet, command, listener
 
 class MyCommandSet(CommandSet):
 	def __init__(self):

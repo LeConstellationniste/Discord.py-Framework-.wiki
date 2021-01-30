@@ -6,7 +6,7 @@ Examples of command:
 ```py
 import asyncio
 import discord
-from discordEasy.easyCommands import Command, command
+from discordEasy.objects import Command, command
 
 # With a simple function to add to the bot with `bot.add_command(hello)` or `bot.add_commands`.
 async def hello(message):
@@ -68,7 +68,7 @@ Examples of command:
 ```py
 import asyncio
 import discord
-from discordEasy.easyCommands import CommandAdmin, command
+from discordEasy.objects import CommandAdmin, command
 
 # With a simple function to add to the bot with `bot.add_command(hello, admin=True)` or `bot.add_commands`.
 async def hello(message):
@@ -93,7 +93,7 @@ Examples of command:
 ```py
 import asyncio
 import discord
-from discordEasy.easyCommands import CommandSuperAdmin, command_super_admin
+from discordEasy.objects import CommandSuperAdmin, command_super_admin
 
 # With a simple function to add to the bot with `bot.add_command(hello, super_admin=True, white_list=[user_id1, user_id2]` or `bot.add_commands`.
 async def hello(message):
@@ -142,7 +142,7 @@ Examples of command:
 ```py
 import asyncio
 import discord
-from discordEasy.easyCommands import Listener, listener
+from discordEasy.objects import Listener, listener
 
 # With a simple function to add to the bot with `bot.add_listener(on_ready)` or `bot.add_listeners`.
 async def on_ready():
