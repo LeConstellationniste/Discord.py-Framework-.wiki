@@ -12,7 +12,7 @@ The logs created with this class follow this format :
 
 |Attributes Name|colorama must be installed | Description | Default value |
 |:-------------:|:---------------:|-------------|:-------------:|
-| `date_fmt` | NO | The date format, see [datetime] format |  `"%Y-%m-%d to %H:%M:%S"` |
+| `date_fmt` | NO | The date format, see [datetime][datetime] format |  `"%Y-%m-%d to %H:%M:%S"` |
 |`color_debug`| YES | The color use for debug logs| `colorama.Fore.CYAN`|
 |`color_info`| YES | The color use for info logs| `colorama.Fore.WHITE`|
 |`color_warning`| YES | The color use for warning logs| `colorama.Fore.YELLOW`|
@@ -77,3 +77,4 @@ The logs created with this class follow this format :
    * **Return:** The new str with occurrences of `to_replace` replace by `new_char`.
 
 [colorama]: https://pypi.org/project/colorama/
+[datetime]: https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes
