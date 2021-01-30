@@ -101,7 +101,7 @@ listener_on_message = Listener(on_message)
 In the `main.py` script, we create and launch the bot.
 
 ```py
-from discordEasy import bot
+from discordEasy import Bot
 
 from my_commands import *
 from my_listeners import *
@@ -188,7 +188,7 @@ class Math(CommandSet):
 	async def product(self, message, a, b):
 		await message.channel.send(f"`{a}*{b} = {a*b}`", reference=message, mention_author=False)
 
-	@command(name="Divide", aliases=("divide", "Div", "div"))
+	@command(name="Divide", aliases=("divide", "Div", "div"), types_options=[float, float])
 	async def divide(self, message, a, b):
 		if b == 0:
 			em_error = discord.Embed(title="DivideByZero Error", color=discord.Colour.red())
@@ -202,7 +202,7 @@ class Math(CommandSet):
 In the `main.py` script, we create and launch the bot.
 
 ```py
-from discordEasy import bot
+from discordEasy import Bot
 
 from help import Help
 from math_commands import Math
