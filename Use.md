@@ -222,7 +222,7 @@ my_bot.run()
 ## Advance use
 If you want to customize your bot as much as possible, you can use inheritance.
 
-### my_bot.py
+### MyBot example
 ```py
 from discordEasy import Bot
 from discordEasy.utils import Logs
