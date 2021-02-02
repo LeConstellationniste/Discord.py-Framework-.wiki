@@ -23,8 +23,8 @@ async def hello(message):
 async def admin(message):
 	await message.channel.send(f"Hello {message.author.mention}! You are administrator!", reference=message)
 
-@command(name="Product", types_options=[int, int])
-async def product(message, a, b):
+@command(name="Product")
+async def product(message, a: int, b: int):
 	await message.channel.send(f"`{a}*{b} = {a*b}`", reference=message)
 ```
 
@@ -41,7 +41,7 @@ async def hello(message):
 async def admin(message):
 	await message.channel.send(f"Hello {message.author.mention}! You are administrator!", reference=message)
 
-async def product(message, a, b):
+async def product(message, a: int, b: int):
 	await message.channel.send(f"`{a}*{b} = {a*b}`", reference=message)
 
 # Or Command create with this function
@@ -54,12 +54,12 @@ async def hello(message):
 async def admin(message):
 	await message.channel.send(f"Hello {message.author.mention}! You are administrator!", reference=message)
 
-async def product(message, a, b):
+async def product(message, a: int, b: int):
 	await message.channel.send(f"`{a}*{b} = {a*b}`", reference=message)
 
 cmd_hello = Command(hello, name="Hello", aliases=("hello", "Hi", "hi"))
 cmd_admin = CommandAdmin(admin, name="Admin")
-cmd_product = Command(product, name="Product", types_options=[int, int])
+cmd_product = Command(product, name="Product")
 ```
 #### my_listeners.py
 With decorators:
@@ -137,33 +137,6 @@ my_bot.run()
 ### With CommandSet class
 There is usually one file per CommandSet, and the CommandSet groups commands and listeners by relevance. In each CommandSet file we can put a setup function that will add the CommandSet to the bot.
 
-#### help.py
-
-```py
-import asyncio
-import discord
-from discordEasy.objects import CommandSet, command
-
-
-class Help(CommandSet):
-	def __init__(self, bot):
-		super().__init__()
-		self.bot = bot
-
-	@command(name='Help', aliases=("help", "H", "h"))
-	async def help(self, message):
-		help_embed = discord.Embed(title="Help", color=discord.Colour.blue())
-		help_embed.description = f"{self.bot.app_info.name} is a test bot.\n\nPrefix of the bot: `{self.bot.prefix}`\n\nIf a command requires options, you must separate the options by: `{self.bot.setp_args}`.\n\n"
-		help_math = f"""Commands Math:
-		* `Addition`: Addition of 2 numbers `a` & `b`. Example: `{self.bot.prefix}Addition 1{self.bot.sep_args}1`. Aliases: `addition`, `Add`, `add`.
-		* `Subtraction`: Subtraction of 2 numbers `a` & `b`. Example: `{self.bot.prefix}Subtraction 1{self.bot.sep_args}1`. Aliases: `substraction`, `Sub`, `sub`.
-		* `Product`: Product of 2 numbers `a` & `b`. Example: `{self.bot.prefix}Product 1{self.bot.sep_args}1`. Aliases: `product`, `Prod`, `prod`.
-		* `Divide`: Divide of 2 numbers `a` & `b`. Example: `{self.bot.prefix}Divide 1{self.bot.sep_args}1`. Aliases: `divide`, `Div`, `div`."""
-		help_embed.description += help_math
-		help_embed.set_author(name=message.author.name, icon_url=message.author.avatar_url)
-		await message.channel.send(embed=help_embed)
-```
-
 #### math_commands.py
 
 ```py
@@ -175,21 +148,22 @@ class Math(CommandSet):
 	def __init__(self, bot):
 		super().__init__()
 		self.bot = bot
+		self.description = "Commands to do differents calculations."
 
-	@command(name="Addition", aliases=("addition", "Add", "add"), types_options=[float, float])
-	async def addition(self, message, a, b):
+	@command(name="Addition", aliases=("addition", "Add", "add"), description="A command to make an addition.")
+	async def addition(self, message, a: float, b: float):
 		await message.channel.send(f"`{a} + {b} = {a + b}`", reference=message, mention_author=False)
 
-	@command(name="Subtraction", aliases=("subtraction", "Sub", "sub"), types_options=[float, float])
-	async def subtraction(self, message, a, b):
+	@command(name="Subtraction", aliases=("subtraction", "Sub", "sub"), description="A command to make an subtraction.")
+	async def subtraction(self, message, a: float, b: float):
 		await message.channel.send(f"`{a} - {b} = {a - b}`", reference=message, mention_author=False)
 
-	@command(name="Product", aliases("product", "Prod", "prod"), types_options=[float, float])
-	async def product(self, message, a, b):
+	@command(name="Product", aliases("product", "Prod", "prod"), description="A command to make a product.")
+	async def product(self, message, a: float, b: float):
 		await message.channel.send(f"`{a}*{b} = {a*b}`", reference=message, mention_author=False)
 
-	@command(name="Divide", aliases=("divide", "Div", "div"), types_options=[float, float])
-	async def divide(self, message, a, b):
+	@command(name="Divide", aliases=("divide", "Div", "div"), description="A command to make an division.")
+	async def divide(self, message, a: float, b: float):
 		if b == 0:
 			em_error = discord.Embed(title="DivideByZero Error", color=discord.Colour.red())
 			em_error.description = "You can't divide by zero!"
@@ -229,8 +203,8 @@ from discordEasy.utils import Logs
 
 
 class MyBot(Bot):
-	def __init__(self, prefix, token, send_errors=False, print_traceback=True, sep_args=" "):
-		super().__init__(self, prefix, token, send_errors, print_traceback, sep_args)
+	def __init__(self, prefix, token, send_errors=False, print_traceback=True, sep_args=" ", colour: discord.Colour = discord.Colour.blue(), colour_error: discord.Colour = discord.Colour.red()):
+		super().__init__(self, prefix, token, send_errors, print_traceback, sep_args, colour, colour_error)
 
 	def a_new_method(self):
 		...
@@ -238,6 +212,6 @@ class MyBot(Bot):
 	async def on_permission_error(self, channel):  # For the time being, the arguments cannot be changed.
 		Logs.warning("a log message")
 		msg_error = "A new message for permission error."
-		em_error = discord.Embed(title="Missing permission", description=msg_error, color=discord.Colour.red())
+		em_error = discord.Embed(title="Missing permission", description=msg_error, color=self.colour_error)
 		await channel.send(embed=em_error)
 ```

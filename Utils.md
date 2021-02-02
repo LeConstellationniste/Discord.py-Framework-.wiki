@@ -57,15 +57,6 @@ The logs created with this class follow this format :
 
 ## Utils functions
 
- * `convert_list_str` <a id="convertListStr"></a>
-   * **Description:** A function to convert several str in desired type. The order of the desired types must correspond to the order of the str. 
-
-   * **Arguments:**
-     * `str_list`: *list[str]* - List of str to be converted to in the corresponding type.
-     * `types`: *list[type]*, List of desired types for the corresponding str (`str_list`).
-
-   * **Return:** The new list with str convert in the desired type.
-
  * `replace_multiple` <a id="replaceMultiple"></a>
    * **Description:** A function to replace several occurrences of a str in a specified occurrence.
 
@@ -76,5 +67,22 @@ The logs created with this class follow this format :
 
    * **Return:** The new str with occurrences of `to_replace` replace by `new_char`.
 
+ * `list_to_str` <a id="listToStr"></a>
+   * **Description:** A function which convert a list in a str enumeration (delete the characters `"["`, `"]"`).
+
+   * **Arguments:**
+     * `_list`: *list* - The list to convert in a *str*.
+
+   * **Return:** *str*.
+
+ * `safe_delete` <a id="safeDelete"></a>
+   * **Description:** A function to delete a [discord.Message][Message] in a secure way.
+
+   * **Arguments:**
+     * `message`: [*discord.Message]* - The discord message to delete.
+     * OPTIONNAL[`delay_`]: *int* - the delay before delete the message in seconds.
+     OPTIONNAL[`warning`]: *bool*, Default: `True` - If `True`, a warning logs is displayed if there is a error.
+
 [colorama]: https://pypi.org/project/colorama/
 [datetime]: https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes
+[Message]: https://discordpy.readthedocs.io/en/latest/api.html#message

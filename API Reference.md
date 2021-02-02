@@ -8,6 +8,9 @@ A base class for the class `Bot`. It's a subclass of [`discord.Client`][Client].
 #### Attributes
  * [`BaseBot.prefix`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
  * [`BaseBot.token`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.coulour`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
+ * [`BaseBot.coulour_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
  * [`BaseBot.avatar_url`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
  * [`BaseBot.app_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BaseBotAttributes)
 
@@ -27,6 +30,9 @@ The Bot class to use. It's a subclass of [`BaseBot`](#BaseBot).
 #### Attributes
  * [`Bot.prefix`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
  * [`Bot.token`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.coulour`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
+ * [`Bot.coulour_error`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
  * [`Bot.avatar_url`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
  * [`Bot.app_info`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
  * [`Bot.send_errors`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Bot#BotAttributes)
@@ -55,8 +61,8 @@ A class to represent a command in Discord.
  * [`Command._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`Command.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`Command.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`Command.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`Command.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`Command.delete_message`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`Command.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
 
 #### Methods
@@ -72,8 +78,8 @@ A subclass of `Command`, to represent a command for members with the permission 
  * [`CommandAdmin._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandAdmin.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandAdmin.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`CommandAdmin.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`CommandAdmin.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandAdmin.delete_message`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandAdmin.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
 
 #### Methods
@@ -89,8 +95,8 @@ A subclass of [`Command`](#ClassCommand), this class represent a command for use
  * [`CommandSuperAdmin._fct`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandSuperAdmin.name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandSuperAdmin.aliases`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`CommandSuperAdmin.types_options`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
- * [`CommandSuperAdmin.nb_args`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
+ * [`CommandSuperAdmin.delete_message`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandSuperAdmin.checks`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandAttributes)
  * [`CommandSuperAdmin.white_list`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#CommandSuperAttributes)
 
@@ -126,10 +132,28 @@ A class to represent a [Discord listener][event-ref].
 #### Attributes
  * [`commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
  * [`listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
+ * [`description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
+ * [`name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#Attributes)
 
 #### Methods
  * [`execute_cmd`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeCommand)
  * [`execute_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeListener)
+
+### BaseHelp
+#### Attributes
+ * [`commands`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#BaseHelpAttributes)
+ * [`listeners`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#BaseHelpAttributes)
+ * [`description`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#BaseHelpAttributes)
+ * [`name`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#BaseHelpAttributes)
+
+#### Methods
+ * [`execute_cmd`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeCommand)
+ * [`execute_listener`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#executeListener)
+ * [`base_embed`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#baseEmbed)
+ * [`first_page`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#firstPage)
+ * [`command_pages`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#commandPages)
+ * [`help`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#help)
+ * [`setup`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/CommandSet#setup)
 
 ## errors
  * [`DiscordEasyError`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordEasyError)
@@ -159,8 +183,9 @@ A class to represent a [Discord listener][event-ref].
 
 ### Utils functions
 
- * [`convert_list_str`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#convertListStr)
+ * [`list_to_str`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#listToStr)
  * [`replace_multiple`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#replaceMultiple)
+ * [`safe_delete`](https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Utils#safeDelete)
 
 [event-ref]: https://discordpy.readthedocs.io/en/latest/api.html#event-reference
 [on_ready]: https://discordpy.readthedocs.io/en/latest/api.html#discord.on_ready

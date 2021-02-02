@@ -12,6 +12,9 @@ my_bot = Bot(prefix=">", token=my_token_bot, print_traceback=True, send_errors=F
 Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `prefix` | *str* | The prefix of bot to call a command in Discord | |
+`description` | *str* | The description for the bot. Use in the help default command | `""` |
+`colour` | [*discord.Colour*][Colour] | The color of bot. It's the color use for normal embeds. | `discord.Colour.blue()` |
+`coulour_error` | [*discord.Colour*][Colour] | The color for embeds of error messages. | `discord.Coulour.red()` |
 `send_errors` | *bool* | If `True`, the errors raised are send to the owner of application ([`self.app_info.owner`][AppInfo]). | `False` |
 `print_traceback` | *bool* | If `True`, all traceback are displayed in console logs. | `True` |
 `sep_args` | *str* | The separator of arguments in a [command][Command], use to extract arguments of a [Discord message][Message]. | `" "` |
@@ -38,8 +41,9 @@ Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `name` | *str* | The name of command use in Discord. | `_fct.__name__` |
 `aliases` | *list[str]* | Aliases for command name use in Discord. | `[]` |
-`types_options` | *list[type]* | List of type for arguments pass in `_fct` (Order of the signature of this function). If use, the arguments pass in Discord are cast in the type specify. | `[]` |
+`description` | *str* | The description for the command. Use in the help default command | `""` |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
+`delete_message` | *bool* | If `True`, the message which call the command is delete after 3 secondes. | `False` |
 
 ### Listener
 Attribute Name | Type | Description | Default value |
@@ -71,6 +75,7 @@ Logs.color_debug = colorama.Fore.BLUE
 [colorama]: https://pypi.org/project/colorama/
 [event-ref]: https://discordpy.readthedocs.io/en/latest/api.html#event-reference
 [on_ready]: https://discordpy.readthedocs.io/en/latest/api.html#discord.on_ready
+[Colour]: https://discordpy.readthedocs.io/en/latest/api.html#colour
 [discord-dev]: https://discord.com/developers/applications
 [Command]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#ClassCommand
 [Listener]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Command-&-Listener#ClassListener

@@ -8,7 +8,7 @@ from discordEasy import Bot
 token = "yourToken"
 prefix = ">"
 
-bot = Bot(prefix=prefix, token=token)  # A instance of Bot is created
+bot = Bot(prefix=prefix, token=token, description="A bot exemple.")  # A instance of Bot is created
 
 ...  # Add Commands, Listeners and CommmandSet here.
 
@@ -23,6 +23,9 @@ Attribute Name | Type | Description | Default value |
 :------------: | :--: | ----------- | :-----------: |
 `prefix` | *str* | The prefix of bot to call a command in Discord | |
 `token` | *str* | The [Discord Bot token][discord-dev]. | |
+`description` | *str* | The description for the bot. Use in the help default command | `""` |
+`colour` | [*discord.Colour*][Colour] | The color of bot. It's the color use for normal embeds. | `discord.Colour.blue()` |
+`coulour_error` | [*discord.Colour*][Colour] | The color for embeds of error messages. | `discord.Coulour.red()` |
 `avatar_url` | *str* | Avatar url of bot. A shortcut to `client.user.avatar_url`. | Initialize with the event [`on_ready`][on_ready] |
 `app_info` | *discord.AppInfo* | The [`discord.AppInfo`][AppInfo] instance. | Initialize with the event [`on_ready`][on_ready] |
 
@@ -90,6 +93,9 @@ Attribute Name | Type | Description | Default value |
 `prefix` | *str* | The prefix of bot to call a command in Discord | |
 `token` | *str* | The [Discord Bot token][discord-dev]. | |
 `avatar_url` | *str* | Avatar url of bot. A shortcut to `client.user.avatar_url`. | Initialize with the event [`on_ready`][on_ready] |
+`description` | *str* | The description for the bot. Use in the help default command | `""` |
+`colour` | [*discord.Colour*][Colour] | The color of bot. It's the color use for normal embeds. | `discord.Colour.blue()` |
+`coulour_error` | [*discord.Colour*][Colour] | The color for embeds of error messages. | `discord.Coulour.red()` |
 `app_info` | *discord.AppInfo* | The [`discord.AppInfo`][AppInfo] instance. | Initialize with the event [`on_ready`][on_ready] |
 `send_errors` | *bool* | If `True`, the errors raised are send to the owner of application ([`self.app_info.owner`][AppInfo]). | `False` |
 `print_traceback` | *bool* | If `True`, all traceback are displayed in console logs. | `True` |
@@ -132,7 +138,6 @@ Attribute Name | Type | Description | Default value |
    * **Arguments:**
      * `command`: *[Command][Command]* or *function* - The command or function to add to the bot. If it's a `function`, a [Command][Command] instance is created with this function.
      * `checks`: *list[function]* - A list of function which return a boolean to check if the command can be execute or not. Use only if `command` argument is a `function`.
-     * `types_options`: *list[type]* - A list of type of arguments (option) of the command, use to automatically convert the arguments given in the message Discord. Use only if `command` argument is a `function`.
      * `admin`: *bool* - If `True` the command is a [`CommandAdmin`][CommandAdmin] instance. Use only if `command` argument is a `function`.
      * `super_admin`: *bool* - If `True` the command is a [`CommandSuperAdmin`][CommandSuperAdmin] instance. Use only if `command` argument is a `function`.
      * `white_list`: *list[int]* - The list of [`User.id`][user-id] which can use the command. Use only if `command` argument is a `function` and if `super_admin` argument is `True`.
@@ -150,8 +155,8 @@ Attribute Name | Type | Description | Default value |
 
    * **Arguments:**
     * `commands`: *list* or *dict* or [*CommandSet*][CommandSet] - The list, dict of commands and functions, to add or a [CommandSet][CommandSet] to add. Several possible uses :
-      * If `commands` is a *list*: the values can be a function, a [command][Command] or a tuple/list `(function, types_options)`.
-      * If `commands` is a *dict*: the keys are the names of commands and the values can be a function or a tuple/list `function, types_options`.
+      * If `commands` is a *list*: the values can be a function, a [command][Command].
+      * If `commands` is a *dict*: the keys are the names of commands and the values is the function.
       * If `commands` is a [*CommandSet*][CommandSet], the other arguments are not used and the CommandSet is add to `Bot.list_set`.
     * `checks`: *list[function]* - the list of check functions, applied to all functions pass in `commands` argument (but not to [Commands][Command]).
     * `admin`: *bool* - If `True`, all functions in `commands` are [admin commands][CommandAdmin] (but not to [Commands][Command]).
@@ -174,6 +179,7 @@ Attribute Name | Type | Description | Default value |
 [Message]: https://discordpy.readthedocs.io/en/latest/api.html#message
 [TextChannel]: https://discordpy.readthedocs.io/en/latest/api.html#textchannel
 [DMChannel]: https://discordpy.readthedocs.io/en/latest/api.html#dmchannel
+[Colour]: https://discordpy.readthedocs.io/en/latest/api.html#colour
 [user-id]: https://discordpy.readthedocs.io/en/latest/api.html#discord.User.id
 [MissingArgumentsError]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#MissingArgumentsError
 [DiscordTypeError]: https://github.com/LeConstellationniste/Discord.py-Framework-/wiki/Exceptions#DiscordTypeError

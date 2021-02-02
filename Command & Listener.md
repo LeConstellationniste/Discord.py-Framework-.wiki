@@ -29,9 +29,9 @@ Attribute Name | Type | Description | Default value |
 `_fct` | *function* | The function executed when the command is called in Discord (with `name` attribute). | |
 `name` | *str* | The name of command use in Discord. | `_fct.__name__` |
 `aliases` | *list[str]* | Aliases for command name use in Discord. | `[]` |
-`types_options` | *list[type]* | List of type for arguments pass in `_fct` (Order of the signature of this function). If use, the arguments pass in Discord are cast in the type specify. | `[]` |
-`nb_args` | *int* | The number of argument to pass in `_fct`. | Calcul the number with the signature of `_fct` |
+`description` | *str* | The description for the command. Use in the help default command | `""` |
 `checks` | *list[function]* | A list of function wich return a boolean. The listener is executed only all checks return `True` | `[]` |
+`delete_message` | *bool* | If `True`, the message which call the command is delete after 3 secondes. | `False` |
 
 ### Methods <a id="CommandMethods"></a>
  * `name_isValid` <a id="Command.name_isValid"></a>
@@ -127,8 +127,9 @@ Attribute Name | Type | Description | Default value |
    * **Arguments:**
      * Optionnal[`name`]: The command name use in Discord. Default: the name of function is use.
      * Optionnal[`aliases`]: *list[str]* - The list of aliases which can be use to call the command in Discord.
-     * Optionnal[`types_options`]: *list[type]* - A list of types for cast arguments in the type specify.
+     * Optionnal[`description`]: *str* - The description for the command. Use in the help default command. Default: `""`
      * Optionnal[`checks`]: A list of fonction wich return a boolean. The command is executed if all checks function return `True`. Default: a Empty list (there is not check function).
+     * Optionnal[`delete_message`]: A boolean, if `True`, the message which call the command is deleted after 3 secondes. Default: `False`.
      * Optionnal[`admin`]: *booleean* - If `True`, the command is a `CommandAdmin`. Default: `False`.
      * Optionnal[`super_admin`]: *booleean* - If `True`, the command is a `CommandSuperAdmin`. Default: `False`.
      * Optionnal[`white_list`]: *list[int]* - The list of user id to pass in white list. Only if `super_admin` argument is `True`. Default: `False`.
