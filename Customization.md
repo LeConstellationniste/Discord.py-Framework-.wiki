@@ -56,6 +56,11 @@ You can use the `Logs` class of the utils module to display logs with the date a
 
 |Attributes Class Name|colorama must be installed | Description | Default value |
 |:-------------:|:---------------:|-------------|:-------------:|
+|`path_info` | NO | The default path for logs info. | `None` (logs are not save) |
+|`path_debug` | NO | The default path for logs debug. | `None` (logs are not save) |
+|`path_warning` | NO | The default path for logs warning. | `None` (logs are not save) |
+|`path_error` | NO | The default path for logs error. | `None` (logs are not save) |
+|`path_success` | NO | The default path for logs success. | `None` (logs are not save) |
 |`date_fmt` | NO | The date format, see [datetime][datetime] format |  `"%Y-%m-%d to %H:%M:%S"` |
 |`color_debug`| YES | The color use for debug logs| `colorama.Fore.CYAN`|
 |`color_info`| YES | The color use for info logs| `colorama.Fore.WHITE`|
